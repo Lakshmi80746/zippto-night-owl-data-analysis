@@ -1,0 +1,19 @@
+Question,Answer
+Delivered orders after cleaning,"316,981"
+Net GMV by city since launch,See data/net_gmv_by_city.csv
+Night order share,16.91%
+Night AOV,₹474.36
+Day AOV,₹575.10
+Night on-time,79.67%
+Day on-time,67.00%
+Night contribution/order,₹-186.33
+Day contribution/order,₹97.09
+Most negative city,Hyderabad (₹-281.42/order)
+Night repeat rate,39.27%
+Night refund rate,2.61%
+Day refund rate,1.93%
+Duplicate rows removed,"3,702"
+Raw UTC timestamp rows,"102,224"
+Free-delivery night orders/user,0.2222
+Control night orders/user,0.1952
+Lift,13.81%
